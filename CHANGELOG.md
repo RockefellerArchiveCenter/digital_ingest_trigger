@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.7](https://github.com/RockefellerArchiveCenter/digital_ingest_trigger/compare/v1.0.6...v1.0.7) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([2f58abf](https://github.com/RockefellerArchiveCenter/digital_ingest_trigger/commit/2f58abf6d6046898156aecd7d84d05c591b7ff82))
+* **deps:** Scheduled dependency updates ([2f58abf](https://github.com/RockefellerArchiveCenter/digital_ingest_trigger/commit/2f58abf6d6046898156aecd7d84d05c591b7ff82))
+* **deps:** Scheduled dependency updates ([b70b5a5](https://github.com/RockefellerArchiveCenter/digital_ingest_trigger/commit/b70b5a5104f6889385d5228643ead975debae72b))
+* **deps:** Scheduled dependency updates ([b70b5a5](https://github.com/RockefellerArchiveCenter/digital_ingest_trigger/commit/b70b5a5104f6889385d5228643ead975debae72b))
+* **deps:** Scheduled dependency updates ([e2bd084](https://github.com/RockefellerArchiveCenter/digital_ingest_trigger/commit/e2bd084010d93315006207093d5bcc9b42aade8b))
+
 ## [1.0.6](https://github.com/RockefellerArchiveCenter/digital_ingest_trigger/compare/v1.0.5...v1.0.6) (2026-11-02)
 
 
